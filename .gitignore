@@ -1,0 +1,51 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments (all common names)
+venv/
+.venv/
+env/
+.env/
+mp-venv/
+
+
+# ===============================
+# IDE / Editors
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Logs & runtime files
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Media / generated data
+# ===============================
+*.mp4
+*.avi
+*.mov
+*.mkv
+frames/
+outputs/
